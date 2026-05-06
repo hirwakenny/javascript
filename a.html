@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color:green;
+    text-align: center;
+    margin-top: 50px;
+}
+
+#notice {
+    font-size: 20px;
+    padding: 15px;
+    margin: 20px auto;
+    width: 60%;
+    background-color: #ffffff;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+</style>
+</head>
+
+<body>
+
+<p id="notice">No announcement yet.</p>
+<button onclick="postAnnouncement()">Post Announcement</button>
+
+<script>
+function postAnnouncement() {
+
+    let notice = document.getElementById("notice");
+
+    notice.innerHTML = "Tomorrow all students must report at 7:00 AM for General Cleaning.";
+
+    notice.style.color = "blue";
+}
+</script>
+
+</body>
+</html>
